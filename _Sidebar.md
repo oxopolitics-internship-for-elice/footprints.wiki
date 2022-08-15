@@ -6,7 +6,7 @@
 
 ## 🗒️ 회의록
 <details>
-<summay>회의록 모음</summary>
+<summary>회의록 모음</summary>
 * [2022.08.08](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.08)
 * [2022.08.09](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.09)
 * [2022.08.10](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.10)
