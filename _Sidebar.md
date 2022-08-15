@@ -7,11 +7,12 @@
 ## 🗒️ 회의록
 <details>
 <summary>회의록 모음</summary>
-* [2022.08.08](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.08)
-* [2022.08.09](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.09)
-* [2022.08.10](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.10)
-* [2022.08.11](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.11)
-* [2022.08.12](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.12)
-* [2022.08.15](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.15)
 
+* [2022.08.08](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.08)  
+* [2022.08.09](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.09)  
+* [2022.08.10](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.10)  
+* [2022.08.11](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.11)  
+* [2022.08.12](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.12)  
+* [2022.08.15](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.15)  
+  
 </details>
