@@ -14,6 +14,8 @@
 
 * [[옥소] 여론조사 클라이언트 페이지](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/%5B%EC%98%A5%EC%86%8C%5D-%EC%97%AC%EB%A1%A0%EC%A1%B0%EC%82%AC-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EB%AC%B8%EC%84%9C%ED%99%94)  
 * [[옥소] 홈페이지 기능 개선 제안](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/%5B%EC%98%A5%EC%86%8C%5D-%EC%98%A5%EC%86%8C%ED%8F%B4%EB%A6%AC%ED%8B%B1%EC%8A%A4-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EB%AC%B8%EC%84%9C%ED%99%94)  
+</details>
+
 
 ## 🗒️ 회의록
 <details>
