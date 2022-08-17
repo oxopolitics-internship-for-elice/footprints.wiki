@@ -17,6 +17,8 @@
 </details>
 
 
+## <img height=20 src="https://play-lh.googleusercontent.com/efwNlvQ3pch_-hZ9xeHf6YF-f_rHzQQo21IVevPLOxpzSVfxuVKom2_7C6axFbC-3rU">  와이어프레임
+* [와이어프레임](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/와이어프레임)  
 ## 🗒️ 회의록
 <details>
 <summary>회의록 모음</summary>
