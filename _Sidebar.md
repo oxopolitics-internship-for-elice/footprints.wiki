@@ -19,6 +19,10 @@
 
 ## <img height=17 src="https://play-lh.googleusercontent.com/efwNlvQ3pch_-hZ9xeHf6YF-f_rHzQQo21IVevPLOxpzSVfxuVKom2_7C6axFbC-3rU">  와이어프레임
 * [와이어프레임](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/와이어프레임)  
+
+## 📝  API 문서
+* [user api 관련 postman](https://documenter.getpostman.com/view/20914545/VUqoPHyz) 
+
 ## 🗒️ 회의록
 <details>
 <summary>회의록 모음</summary>
