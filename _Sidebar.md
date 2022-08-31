@@ -21,7 +21,7 @@
 * [와이어프레임](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/와이어프레임)  
 
 ## 📝  API 문서
-* [통합 API postman 문서](https://documenter.getpostman.com/view/20906923/VUqrMwaw#73716f35-5190-42af-8c2b-356f2af87952)
+* [전체 API postman 문서](https://documenter.getpostman.com/view/20906923/VUqrMwaw#73716f35-5190-42af-8c2b-356f2af87952)
 * [user api 관련 postman](https://documenter.getpostman.com/view/20914545/VUqoPHyz) 
 
 ## 🗒️ 회의록
