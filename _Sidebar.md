@@ -41,6 +41,8 @@
 * [2022.08.23](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.23)
 * [2022.08.24](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.24)
 * [2022.08.26](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.08.26)
+* [2022.09.05 ver 3.0](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/2022.09.05-ver-3.0)
+
 
   
 </details>
