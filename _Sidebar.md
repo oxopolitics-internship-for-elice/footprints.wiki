@@ -17,7 +17,8 @@
 </details>
 
 
-## <img height=17 src="https://play-lh.googleusercontent.com/efwNlvQ3pch_-hZ9xeHf6YF-f_rHzQQo21IVevPLOxpzSVfxuVKom2_7C6axFbC-3rU">  와이어프레임
+## <img height=17 src="https://play-lh.googleusercontent.com/efwNlvQ3pch_-hZ9xeHf6YF-f_rHzQQo21IVevPLOxpzSVfxuVKom2_7C6axFbC-3rU">  프로젝트 구성도
+* [기술 스택](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 * [와이어프레임](https://github.com/oxopolitics-internship-for-elice/footprints/wiki/와이어프레임)  
 
 ## 📝  API 문서
